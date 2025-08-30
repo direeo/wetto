@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrustRent Property Listing</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">TrustRent</div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#">Rent</a></li>
+                <li><a href="#">Buy</a></li>
+                <li><a href="#">Manage Rent</a></li>
+                <li><a href="#">Find Agent</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <a href="#" class="sign-in-btn">Sign in</a>
+            <a href="#" class="list-property-btn">List property</a>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="property-details">
+            <div class="image-gallery-container">
+                <div class="image-gallery" id="imageGallery">
+                    </div>
+                <button class="image-nav-btn left" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button class="image-nav-btn right" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            
+            <div class="content-wrapper">
+                <div class="left-column">
+                    <h1 class="property-title">Property title</h1>
+                    <p class="location">location</p>
+                    <div class="ratings">
+                        <span class="score">4.7 rating</span>
+                        <a href="#" class="reviews">See reviews (127)</a>
+                        <a href="#" class="report-link">Report an issue</a>
+                    </div>
+                    <div class="property-info">
+                        <span><i class="fas fa-bed"></i> 1 bed</span>
+                        <span><i class="fas fa-bath"></i> 1 bath</span>
+                        <span><i class="fas fa-ruler-combined"></i> 1,000 sqft</span>
+                        <span><i class="fas fa-building"></i> Built 2022</span>
+                    </div>
+
+                    <div class="price-section">
+                        <span class="price">₦1,000,000</span>
+                        <span class="price-period">/year</span>
+                        <span class="verified-tag">✓ Verified</span>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <h2 class="section-heading">Description</h2>
+                    <p class="description-text">
+                        Beautiful and modern 3-bedroom apartment located in the heart of Victoria Island. This property features contemporary finishes, spacious rooms, and excellent natural lighting. The apartment is perfect for professionals and families looking for a premium living experience in one of Lagos's most prestigious neighborhoods.
+                    </p>
+
+                    <div class="section-divider"></div>
+
+                    <h2 class="section-heading">Amenities</h2>
+                    <div class="amenities-list">
+                        <span><i class="fas fa-swimming-pool"></i> Swimming pool</span>
+                        <span><i class="fas fa-dumbbell"></i> Gym</span>
+                        <span><i class="fas fa-wifi"></i> Internet</span>
+                        <span><i class="fas fa-fan"></i> Air conditioning</span>
+                        <span><i class="fas fa-car"></i> Parking space</span>
+                        <span><i class="fas fa-lock"></i> 24/7 Security</span>
+                    </div>
+
+                    <div class="section-divider"></div>
+                    
+                    <h2 class="section-heading">Property rules</h2>
+                    <div class="rules-list">
+                        <span>⚫ No pets</span>
+                        <span>⚫ No smoking</span>
+                        <span>⚫ Lights off after 10pm</span>
+                        <span>⚫ No parties</span>
+                        <span>⚫ No free parking</span>
+                        <span>⚫ Do not damage property</span>
+                    </div>
+
+                </div>
+
+                <div class="right-column">
+                    <div class="card cost-breakdown-card">
+                        <h3 class="section-heading">Cost Breakdown</h3>
+                        <p class="warning"><i class="fas fa-exclamation-triangle"></i> Do not make payments off-site.</p>
+                        <div class="breakdown-list">
+                            <div class="breakdown-item">
+                                <span>Rent (yearly)</span>
+                                <span>₦900,000</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span>Agent fee (10%)</span>
+                                <span>₦90,000</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span>Service fee</span>
+                                <span>₦50,000</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span>Inspection fee</span>
+                                <span>₦5,000</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span>Legal fee</span>
+                                <span>₦15,000</span>
+                            </div>
+                        </div>
+                        <div class="breakdown-item total">
+                            <span>Total first payment:</span>
+                            <span>₦1,060,000</span>
+                        </div>
+                        <button class="request-btn">Request Inspection (₦5000)</button>
+                        <p class="fee-note">Inspection fee held in escrow till viewing</p>
+                    </div>
+
+                    <div class="card listed-by-card">
+                        <h3 class="section-heading">Listed by</h3>
+                        <div class="agent-info">
+                            <div class="agent-name">Accomplice Reality <span class="gold-tag">Gold</span></div>
+                            <p class="agent-type">A Licensed agent</p>
+                        </div>
+                        <div class="agent-ratings">
+                            <span class="score">4.7 rating</span>
+                            <a href="#" class="reviews">See reviews (127)</a>
+                        </div>
+                        <button class="contact-agent-btn">Contact Agent</button>
+                        <a href="#" class="profile-link">View Profile</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-properties">
+            <h2 class="section-heading">Related properties</h2>
+            <div class="properties-grid">
+                <div class="property-card">
+                    <div class="image-placeholder"></div>
+                    <div class="card-content">
+                        <div class="verified-tag">✓ Verified</div>
+                        <h4 class="card-title">Property title</h4>
+                        <p class="card-location">location</p>
+                        <p class="card-info"><i class="fas fa-bed"></i> 1 bed, <i class="fas fa-bath"></i> 1 bath, <i class="fas fa-ruler-combined"></i> 1,000 sqft</p>
+                        <p class="card-price">₦1,000,000</p>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="image-placeholder"></div>
+                    <div class="card-content">
+                        <div class="verified-tag">✓ Verified</div>
+                        <h4 class="card-title">Property title</h4>
+                        <p class="card-location">location</p>
+                        <p class="card-info"><i class="fas fa-bed"></i> 1 bed, <i class="fas fa-bath"></i> 1 bath, <i class="fas fa-ruler-combined"></i> 1,000 sqft</p>
+                        <p class="card-price">₦1,000,000</p>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="image-placeholder"></div>
+                    <div class="card-content">
+                        <div class="verified-tag">✓ Verified</div>
+                        <h4 class="card-title">Property title</h4>
+                        <p class="card-location">location</p>
+                        <p class="card-info"><i class="fas fa-bed"></i> 1 bed, <i class="fas fa-bath"></i> 1 bath, <i class="fas fa-ruler-combined"></i> 1,000 sqft</p>
+                        <p class="card-price">₦1,000,000</p>
+                    </div>
+                </div>
+                <div class="property-card">
+                    <div class="image-placeholder"></div>
+                    <div class="card-content">
+                        <div class="verified-tag">✓ Verified</div>
+                        <h4 class="card-title">Property title</h4>
+                        <p class="card-location">location</p>
+                        <p class="card-info"><i class="fas fa-bed"></i> 1 bed, <i class="fas fa-bath"></i> 1 bath, <i class="fas fa-ruler-combined"></i> 1,000 sqft</p>
+                        <p class="card-price">₦1,000,000</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <div class="logo">TrustRent</div>
+                <p>Nigeria's most trusted rental marketplace. Find verified properties, connect with honest agents, and rent with confidence.</p>
+                <div class="social-icons">...</div>
+            </div>
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Renter Guides</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Find an Agent</a></li>
+                    <li><a href="#">List Your Property</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Find Rentals</a></li>
+                    <li><a href="#">Buy Property</a></li>
+                    <li><a href="#">Find an Agent</a></li>
+                    <li><a href="#">List Your Property</a></li>
+                    <li><a href="#">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-column newsletter">
+                <h4>Newsletter</h4>
+                <p>Subscribe to our newsletter for the latest property listings and rental tips.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 TrustRent. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
